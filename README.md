@@ -31,7 +31,7 @@ This project is a **Conversational Retrieval-Augmented Generation (RAG) chatbot*
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/yourusername/your-repo-name.git
+   git clone https://github.com/aljebraschool/Conversational-RAG-with-PDF-Upload-and-Chat-History.git
    cd your-repo-name
    ```
 
