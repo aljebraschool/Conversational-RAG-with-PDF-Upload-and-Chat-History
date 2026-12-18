@@ -32,7 +32,7 @@ This project is a **Conversational Retrieval-Augmented Generation (RAG) chatbot*
 
    ```bash
    git clone https://github.com/aljebraschool/Conversational-RAG-with-PDF-Upload-and-Chat-History.git
-   cd your-repo-name
+   cd Conversational-RAG-with-PDF-Upload-and-Chat-History.git
    ```
 
 2. **Install dependencies:**
